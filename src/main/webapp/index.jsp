@@ -1,46 +1,45 @@
-<!DOCTYPE html>
+!DOCTYPE html>
 <html>
 <head>
     <title>Roshini Closet</title>
 
     <style>
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-        }
-
         body{
             font-family: Arial, sans-serif;
-            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            margin:0;
+            background:#f5f5f5;
         }
 
         header{
-            background-color:#333;
+            background:#ff4081;
             color:white;
             text-align:center;
             padding:20px;
         }
 
         .container{
-            width:90%;
-            margin:auto;
-            padding:20px;
-        }
-
-        .products{
             display:flex;
             flex-wrap:wrap;
-            justify-content:space-around;
+            justify-content:center;
+            padding:20px;
         }
 
         .card{
-            background:white;
             width:300px;
+            background:white;
             margin:15px;
-            padding:20px;
             border-radius:10px;
-            box-shadow:0 2px 10px rgba(0,0,0,0.2);
+            overflow:hidden;
+            box-shadow:0px 2px 8px gray;
+        }
+
+        .card img{
+            width:100%;
+            height:300px;
+            object-fit:cover;
+        }
+
+        .card h3{
             text-align:center;
         }
 
@@ -48,7 +47,7 @@
             color:green;
             font-size:22px;
             font-weight:bold;
-            margin-top:10px;
+            text-align:center;
         }
 
         footer{
@@ -56,7 +55,6 @@
             color:white;
             text-align:center;
             padding:20px;
-            margin-top:30px;
         }
     </style>
 </head>
@@ -64,61 +62,55 @@
 <body>
 
 <header>
-    <h1>Roshini Closet</h1>
-    <p>Fashion Dresses & Handbags Collection</p>
+    <h1>🌸 Roshini Closet 🌸</h1>
+    <h2>Fashion Dresses & Handbags</h2>
 </header>
 
 <div class="container">
 
-    <h2 style="text-align:center;">Our Products</h2>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c">
+        <h3>Floral Maxi Dress</h3>
+        <p class="price">₹1,499</p>
+    </div>
 
-    <div class="products">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f">
+        <h3>Party Wear Dress</h3>
+        <p class="price">₹2,299</p>
+    </div>
 
-        <div class="card">
-            <h3>Floral Maxi Dress</h3>
-            <p>Elegant party wear dress.</p>
-            <p class="price">₹1,499</p>
-        </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b">
+        <h3>Designer Dress</h3>
+        <p class="price">₹1,999</p>
+    </div>
 
-        <div class="card">
-            <h3>Designer Kurti</h3>
-            <p>Comfortable ethnic wear.</p>
-            <p class="price">₹999</p>
-        </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3">
+        <h3>Leather Hand Bag</h3>
+        <p class="price">₹1,799</p>
+    </div>
 
-        <div class="card">
-            <h3>Evening Gown</h3>
-            <p>Premium fashion collection.</p>
-            <p class="price">₹2,499</p>
-        </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e">
+        <h3>Luxury Hand Bag</h3>
+        <p class="price">₹2,499</p>
+    </div>
 
-        <div class="card">
-            <h3>Leather Handbag</h3>
-            <p>Stylish and spacious.</p>
-            <p class="price">₹1,799</p>
-        </div>
-
-        <div class="card">
-            <h3>Tote Bag</h3>
-            <p>Perfect for daily use.</p>
-            <p class="price">₹899</p>
-        </div>
-
-        <div class="card">
-            <h3>Shoulder Handbag</h3>
-            <p>Modern trendy design.</p>
-            <p class="price">₹1,299</p>
-        </div>
-
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+        <h3>Premium Tote Bag</h3>
+        <p class="price">₹1,299</p>
     </div>
 
 </div>
 
 <footer>
     <h2>Contact Us</h2>
-    <p>Roshini Closet</p>
-    <p>Phone: +91 98765 43210</p>
-    <p>Email: contact@roshinicloset.com</p>
+    <p>📞 Phone: +91 98765 43210</p>
+    <p>📧 Email: roshinicloset@gmail.com</p>
+    <p>📍 Hyderabad, Telangana</p>
 </footer>
 
 </body>
